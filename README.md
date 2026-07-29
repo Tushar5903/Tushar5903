@@ -243,14 +243,19 @@ Completed an intensive full stack development training programme, building produ
 
 ## ◈ GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tushar5903&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=7C3AED&hide_border=false&include_all_commits=true&count_private=true&rank_icon=github" width="49%" alt="GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Tushar5903&theme=tokyonight&background=0D0D1A&border=7C3AED&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=A78BFA&sideNums=8B5CF6&dates=6D28D9" width="49%" alt="Streak Stats"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-ruby-zeta-24.vercel.app/api?username=Tushar5903&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=7C3AED&hide_border=false&rank_icon=github&cache_seconds=86400" width="100%" alt="GitHub Stats"/>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-streak-stats-eight.vercel.app?user=Tushar5903&theme=tokyonight&background=0D0D1A&border=7C3AED&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=A78BFA&sideNums=8B5CF6&dates=6D28D9" width="100%" alt="Streak Stats"/>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushar5903&layout=compact&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&text_color=C4B5FD&hide_border=false&langs_count=8" width="44%" alt="Top Languages"/>
+  <img src="https://github-readme-stats-ruby-zeta-24.vercel.app/api/top-langs/?username=Tushar5903&layout=compact&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&text_color=C4B5FD&hide_border=false&langs_count=8&cache_seconds=86400" width="45%" alt="Top Languages"/>
 </p>
 
 ---
