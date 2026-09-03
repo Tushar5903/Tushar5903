@@ -260,15 +260,6 @@ Completed an intensive full stack development training programme, building produ
 
 ---
 
-
-## ◈ Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tushar5903&bg_color=0D0D1A&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&area_color=4C1D95&hide_border=false&border_color=7C3AED&custom_title=Contribution%20Activity%20Graph" width="97%" alt="Contribution Activity Graph"/>
-</p>
-
----
-
 ## ◈ Current Focus
 
 ```yaml
