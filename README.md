@@ -91,6 +91,32 @@ I approach every project with a **product engineering mindset** — balancing de
 ## ◈ Featured Projects
 
 <details>
+<summary><strong>📖 StoryVerse — Story Publishing + Review Platform</strong></summary>
+<br/>
+
+A full-stack story publishing and review platform with a React + Spring Boot + MySQL architecture. Readers discover books via search, genre filters and leaderboards, write verdict reviews, track reading progress and read chapters; writers draft stories, add chapters, upload covers and publish via a server-paginated dashboard; admins curate content with env-only super-admin moderation — fully deployed on free-tier cloud.
+
+<div align="center">
+
+| Attribute | Detail |
+|:---|:---|
+| **Stack** | React 19 · Vite 8 · Redux Toolkit · Lexical · Java 21 · Spring Boot 3.5 · MySQL · Flyway · Cloudinary |
+| **Scale** | Multi-role USER / ADMIN / SUPER_ADMIN · Server-paged writer library · 17 Flyway migrations · Dockerised backend |
+| **Performance** | Server-side pagination (`GET /books/mine?page&size=50`) · AbortController stale-request cancel · Caffeine caches · Cloudinary CDN |
+| **Security** | OTP registration · JWT access (30m) + rotating refresh (2d) · Rate limiting · Env-only super-admin (fail-closed) · `ddl-auto=validate` |
+| **Impact** | Verdict reviews (`SKIP / TIME_PASS / GO_FOR_IT / PERFECTION`) · Leaderboard · Reading progress · Chapter reader · Live frontend + backend |
+| **Live Demo** | [story-verse-mu.vercel.app](https://story-verse-mu.vercel.app) |
+| **Repository** | [github.com/Tushar5903/StoryVerse](https://github.com/Tushar5903/StoryVerse) |
+
+</div>
+
+StoryVerse solves a concrete end-to-end product problem: readers need a fast, trustworthy place to discover stories and judge them quickly, while writers need a clean draft-to-publish workflow with chapter management and cover uploads. The backend implements JWT auth with single-flight refresh, OTP verification, role-scoped middleware, and an env-only super-admin login with no DB row — so moderation stays secure even on a free-tier MySQL host. The frontend delivers explore/search/genre filtering, book detail with verdicts, leaderboard, and a performant paginated writer dashboard, proving production-grade Java full stack ownership beyond MERN.
+
+</details>
+
+---
+
+<details>
 <summary><strong>🐾 Pet Saathi — Full Stack Pet Care Platform</strong></summary>
 <br/>
 
@@ -218,9 +244,10 @@ Completed an intensive full stack development training programme, building produ
 |:---:|:---|
 | 🎓 **Academic Excellence** | CGPA 8.2 / 10 · B.Tech CSE · GGSIPU Delhi |
 | 📜 **Diploma Distinction** | 84.72% · BTE Polytechnic · Computer Science |
-| 🚀 **3 Live Deployments** | Pet Saathi · Job Portal · Study Notion — all production-deployed on Vercel |
+| 🚀 **4 Live Deployments** | Pet Saathi · Job Portal · Study Notion · StoryVerse — all production-deployed |
 | 🤖 **AI Integration** | Built AI-powered features using Groq / LLaMA 3.1 in full stack MERN applications |
 | 🔐 **Security Engineering** | Implemented dual-token JWT auth with route-scoped middleware across multiple platforms |
+| ☕ **Java Full Stack** | Built StoryVerse — Spring Boot 3.5 + MySQL + Flyway production backend with React frontend |
 | 🌐 **Open Source Profile** | Active GitHub profile with documented repositories and structured READMEs |
 
 </div>
